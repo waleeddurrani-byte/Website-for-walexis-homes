@@ -1,0 +1,6 @@
+{
+  "name": "Walexis Homes",
+  "description": "Premium real estate platform for Pakistan featuring property listings, interactive map search, agent portal, and expert market insights.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["Firebase", "Google Maps", "Real-time Chat", "Property Management"]
+}
